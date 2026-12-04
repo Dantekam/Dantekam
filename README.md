@@ -4,7 +4,7 @@ I'm a Computer Science graduate student at the University of North Carolina Wilm
 
 ## Currently Working On
 
-- **[YoutubeRecap]** - A rendition of the current Youtube Recap to now include total minutes of watch time throughout the year
+- **[YoutubeRecap](https://github.com/Dantekam/YouTubeRecap)** - A rendition of the current Youtube Recap to now include total minutes of watch time throughout the year
 - **[MultiViewingExperience](https://github.com/Dantekam/MultiViewingExperience)** - Multiplayer 360° VR platform using Unity, C#, Meta Quest, and Ubiq
 - **[Human-Agent LEGO Co-Build](https://github.com/Dantekam/Human-AgentLegoCo-Build)** - VR construction environment supporting research into human–AI collaboration and trust
 - **[Wayback Public Library](https://github.com/Dantekam/WaybackPublicLibrary)** - Web-based library information system being developed as part of graduate database coursework
